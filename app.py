@@ -41,16 +41,28 @@ with col1:
 
 with col2:
     st.subheader("Texto que você deseja efetuar a busca")
-    text = st.text_area(
-        "Digite/cole o texto aqui",
-        height=200,
-        placeholder="Ex.: Quando você vem? Quem falou isso? ...",
-    )
+
+    with st.form("form_busca"):
+        text = st.text_area(
+            "Digite/cole o texto aqui",
+            height=200,
+            placeholder="Ex.: Quando você vem? Quem falou isso? ...",
+        )
+
+        submitted = st.form_submit_button(
+            "Buscar",
+            use_container_width=True
+        )
+
 
 st.divider()
 
+if not submitted:
+    st.info("Digite um texto e clique em **Buscar**.")
+    st.stop()
+
 if not text.strip():
-    st.info("Digite um texto para ver as ocorrências.")
+    st.warning("O texto está vazio.")
     st.stop()
 
 # normaliza o texto
