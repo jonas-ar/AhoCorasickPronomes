@@ -1,0 +1,76 @@
+{
+  "pessoais_reto": [
+    "eu", "tu", "ele", "ela",
+    "nós", "vós", "eles", "elas",
+    "você", "vocês"
+  ],
+
+  "pessoais_obliquo": [
+    "me", "mim", "comigo",
+    "te", "ti", "contigo",
+    "se", "si", "consigo",
+    "o", "a", "os", "as",
+    "lhe", "lhes",
+    "nos", "conosco",
+    "vos", "convosco"
+  ],
+
+  "possessivos": [
+    "meu", "minha", "meus", "minhas",
+    "teu", "tua", "teus", "tuas",
+    "seu", "sua", "seus", "suas",
+    "nosso", "nossa", "nossos", "nossas",
+    "vosso", "vossa", "vossos", "vossas"
+  ],
+
+  "demonstrativos": [
+    "este", "esta", "estes", "estas", "isto",
+    "esse", "essa", "esses", "essas", "isso",
+    "aquele", "aquela", "aqueles", "aquelas", "aquilo",
+    "mesmo", "mesma", "mesmos", "mesmas",
+    "próprio", "própria", "próprios", "próprias",
+    "tal", "tais"
+  ],
+
+  "relativos": [
+    "que", "quem", "qual", "quais",
+    "cujo", "cuja", "cujos", "cujas",
+    "onde"
+  ],
+
+  "interrogativos": [
+    "quem", "que", "qual", "quais",
+    "quanto", "quanta", "quantos", "quantas",
+    "onde", "como", "quando", "por que"
+  ],
+
+  "indefinidos": [
+    "alguém", "ninguém",
+    "algo", "nada",
+    "tudo",
+    "outro", "outra", "outros", "outras",
+    "algum", "alguma", "alguns", "algumas",
+    "nenhum", "nenhuma", "nenhuns", "nenhumas",
+    "todo", "toda", "todos", "todas",
+    "muito", "muita", "muitos", "muitas",
+    "pouco", "pouca", "poucos", "poucas",
+    "certo", "certa", "certos", "certas",
+    "vário", "vária", "vários", "várias",
+    "tanto", "tanta", "tantos", "tantas",
+    "qualquer", "quaisquer",
+    "cada"
+  ],
+
+  "tratamento": [
+    "você", "vocês",
+    "senhor", "senhora", "senhores", "senhoras",
+    "vossa senhoria",
+    "vossa excelência",
+    "vossa magnificência",
+    "vossa santidade"
+  ],
+
+  "reflexivos": [
+    "me", "te", "se", "nos", "vos", "si"
+  ]
+}
